@@ -28,5 +28,5 @@ desktop.ini
 #Get rid of generated prompts 
 prompts/*
 
-#Get rid of any generated anylsis grahs 
+#Get rid of any generated anylsis graphs/csv files.  
 analysis_results/
